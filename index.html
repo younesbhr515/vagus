@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE VAGUS | وثيقة المواصفات الفنية والوظيفية الكاملة</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Supabase JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header class="site-header" id="siteHeader">
+        <div class="header-inner">
+            <a href="#" class="logo">THE VAGUS<span class="accent-dot">.</span></a>
+            <nav class="main-nav">
+                <a href="#problems">المشاكل</a>
+                <a href="#mechanism">الآلية</a>
+                <a href="#portfolio">المعرض</a>
+                <a href="#closing">التأكيد</a>
+            </nav>
+            <a href="#closing" class="cta-btn"> احجز جلستك </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- ========== HERO SECTION ========== -->
+        <section class="hero-section section" id="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-text fade-in">
+                        <h1>
+                            <span class="highlight">THE VAGUS</span>: نحن لا نصمم مواقع..<br>نحن نبني الأنظمة الرقمية المركزية لنمو الشركات.
+                        </h1>
+                        <p class="hero-sub">
+                            نصمم متاجر إلكترونية ومواقع تعريفية فخمة، فائقة السرعة، ومحسّنة سيكولوجياً لزيادة تحويل الزوار إلى مشترين خلال <strong>10 إلى 14 يوماً</strong> فقط.
+                        </p>
+                        <div class="hero-cta-row">
+                            <a href="#closing" class="hero-cta-main">
+                                <span class="pulse-ring"></span>
+                                احجز جلستك الاستراتيجية المجانية الآن
+                            </a>
+                            <span class="seats-badge">
+                                <span class="dot"></span> متبقي 3 مقاعد فقط هذا الشهر لبدء المشاريع
+                            </span>
+                        </div>
+                    </div>
+                    <div class="hero-visual fade-in">
+                        <div class="floating-group">
+                            <div class="mesh-sphere">
+                                <svg class="power-icon" viewBox="0 0 24 24" fill="none">
+    <path
+        d="M7.5 5.5a8 8 0 1 0 9 0"
+        stroke="currentColor"
+        stroke-width="3.8"
+        stroke-linecap="round"/>
+
+    <path
+        d="M12 2v9"
+        stroke="currentColor"
+        stroke-width="3.8"
+        stroke-linecap="round"/>
+</svg>
+                            </div>
+                            <div class="sphere-text">
+                                <span class="brand-name">THE VAGUS</span>
+                                <span class="glow-line"></span>
+                                <span class="brand-tagline">service agency</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PROBLEM GRID ========== -->
+        <section class="section" id="problems">
+            <div class="container">
+                <span class="section-label fade-in">قاعة الألم والتحليل</span>
+                <h2 class="section-title fade-in">ثلاثة أعداء صامتين يقتلون نموك الرقمي</h2>
+                <p class="section-subtitle fade-in">تشخيص دقيق للمشكلات التي تعاني منها الشركات قبل أن تصل إلينا.</p>
+                <div class="problem-grid">
+                    <div class="problem-card fade-in">
+                        <span class="card-icon">
+                            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                        </span>
+                        <h3>بطء قاتل</h3>
+                        <p>مواقع تستغرق أكثر من 3 ثوانٍ للتحميل تقتل 50% من مبيعات إعلاناتك قبل أن تبدأ. كل ميلي ثانية تأخير = خسارة عميل محتمل.</p>
+                    </div>
+                    <div class="problem-card fade-in">
+                        <span class="card-icon">
+                            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                                <line x1="8" y1="21" x2="16" y2="21"/>
+                                <line x1="12" y1="17" x2="12" y2="21"/>
+                                <path d="M17 5l-2 2"/>
+                                <path d="M17 8l-2 5"/>
+                                <path d="M14 6l-3 1"/>
+                                <path d="M14 9l-4 3"/>
+                                <circle cx="14.5" cy="7" r="1.5" fill="currentColor" stroke="none"/>
+                                <circle cx="17" cy="5" r="0.8" fill="currentColor" stroke="none"/>
+                            </svg>
+                        </span>
+                        <h3>تصاميم عقيمة</h3>
+                        <p>مظهر جميل بلا هندسة بيعية يحول موقعك إلى مجرد لوحة مهجورة لا تجلب عملاء. الجمال وحده لا يصنع المبيعات.</p>
+                    </div>
+                    <div class="problem-card fade-in">
+                        <span class="card-icon">
+                            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="8" height="8" rx="2"/>
+                                <rect x="13" y="2" width="9" height="8" rx="2"/>
+                                <rect x="2" y="13" width="9" height="9" rx="2"/>
+                                <rect x="13" y="13" width="9" height="9" rx="2"/>
+                                <line x1="10" y1="6" x2="13" y2="6"/>
+                                <line x1="6" y1="10" x2="6" y2="13"/>
+                            </svg>
+                        </span>
+                        <h3>أنظمة مفككة</h3>
+                        <p>عدم ربط بوابات الدفع والسيو والتحليلات بشكل صحيح يجعلك تعاني في إدارة عملك يدوياً، وتفقد بيانات ثمينة يومياً.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== UNIQUE MECHANISM / TIMELINE ========== -->
+        <section class="section" id="mechanism">
+            <div class="container">
+                <span class="section-label fade-in">آلية "العصب المركزي"</span>
+                <h2 class="section-title fade-in">كيف تحول THE VAGUS موقعك إلى جهاز عصبي رقمي متكامل</h2>
+                <p class="section-subtitle fade-in">منهجية ممنهجة من 3 مراحل لبناء نظام رقمي مركزي ينمو بأعمالك تلقائياً.</p>
+                <div class="timeline">
+                    <div class="timeline-step fade-in">
+                        <div class="step-num">01</div>
+                        <div class="step-content">
+                            <h4>السرعة والتهيئة السيبرانية</h4>
+                            <p>نضغط الأكواد ونحسن الصور لضمان تحميل الموقع تحت 1.8 ثانية. نستخدم تقنيات تحميل متقدمة تجعل موقعك أسرع من 95% من المنافسين.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step fade-in">
+                        <div class="step-num">02</div>
+                        <div class="step-content">
+                            <h4>الهندسة السيكولوجية للمستخدم (UI/UX)</h4>
+                            <p>نصمم مسارات حركة سلسة تجعل العميل ينتقل من الإعجاب إلى الشراء بأقل نقرات ممكنة. كل بكسل له وظيفة سيكولوجية مدروسة.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step fade-in">
+                        <div class="step-num">03</div>
+                        <div class="step-content">
+                            <h4>الربط العصبي المتكامل</h4>
+                            <p>ندمج بوابات الدفع، سيستم الشحن، وأدوات التتبع (Pixels) ليعمل بيزنسك وتستقبل أموالك تلقائياً. نظام واحد يربط كل شيء معاً.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PORTFOLIO SHOWROOM ========== -->
+        <section class="section" id="portfolio">
+            <div class="container">
+                <span class="section-label fade-in">معرض الأنظمة</span>
+                <h2 class="section-title fade-in">أنظمة رقمية أطلقناها لشركات طموحة</h2>
+                <p class="section-subtitle fade-in">لقطات حية من مواقع ومتاجر إلكترونية صممناها بدقة هندسية.</p>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item fade-in">
+                        <div style="width:100%;height:100%;background:linear-gradient(135deg,#1F2833,#2a3a4a);display:flex;align-items:center;justify-content:center;color:#45A29E;font-family:Cairo,sans-serif;font-weight:700;font-size:1.2rem;">NexaStore</div>
+                        <div class="overlay">
+                            <button class="preview-btn">🔍 معاينة النظام الحقيقي</button>
+                        </div>
+                    </div>
+                    <div class="portfolio-item fade-in">
+                        <div style="width:100%;height:100%;background:linear-gradient(135deg,#1F2833,#2a3a4a);display:flex;align-items:center;justify-content:center;color:#45A29E;font-family:Cairo,sans-serif;font-weight:700;font-size:1.2rem;">CypherLab</div>
+                        <div class="overlay">
+                            <button class="preview-btn">🔍 معاينة النظام الحقيقي</button>
+                        </div>
+                    </div>
+                    <div class="portfolio-item fade-in">
+                        <div style="width:100%;height:100%;background:linear-gradient(135deg,#1F2833,#2a3a4a);display:flex;align-items:center;justify-content:center;color:#45A29E;font-family:Cairo,sans-serif;font-weight:700;font-size:1.2rem;">AstralPay</div>
+                        <div class="overlay">
+                            <button class="preview-btn">🔍 معاينة النظام الحقيقي</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== مركز تأكيد العمليات ========== -->
+        <section class="section" id="closing">
+            <div class="container">
+                <div class="closing-layout">
+                    <div class="faq-list fade-in">
+                        <span class="section-label"> ضمان الأداء والاستقرار</span>
+                        <h2 class="section-title" style="font-size: 2rem;">إجابات صريحة ومباشرة</h2>
+                        <details class="faq-item" open>
+                            <summary>كيف يتم تسليم وتأكيد الطلبات؟</summary>
+                            <div class="faq-answer">بعد اختيار باقة الخدمة من المتجر أعلاه، تنقر على قنوات التأكيد الرسمية لتفتح محادثة مباشرة معي عبر الواتساب أو التليغرام لتثبيت التفاصيل وبدء التنفيذ فوراً.</div>
+                        </details>
+                        <details class="faq-item">
+                            <summary>ما هي خيارات وطرق الدفع المتاحة؟</summary>
+                            <div class="faq-answer">نوفر مرونة كاملة؛ ندعم استلام المدفوعات الدولية عبر بطاقات الفيزا والتحويلات الرسمية، كما نتيح للعملاء المحليين الدفع السريع والآمن عبر حساب الـ CCP لضمان أعلى مستويات الموثوقية.</div>
+                        </details>
+                        <details class="faq-item">
+                            <summary>ماذا لو احتجت إلى تعديلات بعد إطلاق النظام؟</summary>
+                            <div class="faq-answer">نلتزم معك بتقديم تعديلات مفتوحة حتى يطابق النظام رؤيتك الاستراتيجية تماماً، بالإضافة إلى 30 يوماً كاملة من الدعم الفني والمراقبة السيبرانية مجاناً.</div>
+                        </details>
+                    </div>
+                    <div class="confirmation-hub fade-in">
+                        <div class="confirmation-icon">
+                            <svg viewBox="0 0 64 64" width="64" height="64" fill="none">
+                                <path d="M32 2L6 14v20c0 15.6 11.2 27.4 26 30 14.8-2.6 26-14.4 26-30V14L32 2z" fill="rgba(69,162,158,0.12)" stroke="currentColor" stroke-width="2"/>
+                                <path d="M26 32l6 6 8-12" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="hub-title">مركز تأكيد العمليات الفوري</h3>
+                        <p class="hub-desc">لتأكيد الخدمة المحددة، أو إرسال تفاصيل مشروع مخصص، تواصل مباشرة مع الإدارة التنفيذية لـ THE VAGUS عبر المنصات الآمنة التالية:</p>
+                        <div class="channel-buttons">
+                            <a href="https://wa.me/1234567890" target="_blank" class="channel-btn btn-whatsapp" rel="noopener noreferrer">
+                                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+                                </svg>
+                                التواصل عبر WhatsApp
+                            </a>
+                            <a href="https://t.me/yourusername" target="_blank" class="channel-btn btn-telegram" rel="noopener noreferrer">
+                                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.16.16-.295.295-.605.295l.213-3.05 5.56-5.023c.242-.213-.054-.334-.373-.121l-6.87 4.326-2.96-.924c-.643-.204-.657-.643.136-.953l11.566-4.458c.538-.196 1.006.128.832.936z"/>
+                                </svg>
+                                التواصل عبر Telegram
+                            </a>
+                        </div>
+                        <p class="hub-footer-notice"> نرد عادةً خلال دقائق معدودة لتثبيت حجز مشروعك والبدء في هندسته فوراً.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2026 THE VAGUS — الأنظمة الرقمية المركزية لنمو الشركات. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- ========== MODAL: نموذج طلب الخدمة ========== -->
+    <div class="modal-overlay" id="orderModal">
+        <div class="modal-container">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <h2 class="modal-title">احجز جلستك الاستراتيجية</h2>
+            <p class="modal-subtitle">املأ النموذج وسنتواصل معك خلال ساعة.</p>
+            <form id="orderForm" class="order-form">
+                <div class="form-row">
+                    <div class="form-group half">
+                        <input type="text" id="clientName" placeholder="الاسم الكامل *" required>
+                    </div>
+                    <div class="form-group half">
+                        <input type="email" id="clientEmail" placeholder="البريد الإلكتروني *" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group half country-col">
+                        <div class="country-picker" id="countryPicker">
+                            <input type="text" id="countryInput" class="country-input" placeholder="اختر الدولة *" autocomplete="off" required>
+                            <input type="hidden" id="clientCountry" name="clientCountry">
+                            <div class="country-dropdown" id="countryDropdown"></div>
+                        </div>
+                    </div>
+                    <div class="form-group half">
+                        <input type="tel" id="clientPhone" placeholder="رقم الهاتف *" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group half">
+                        <div class="country-picker" id="servicePicker">
+                            <input type="text" id="serviceInput" class="country-input" placeholder="اختر الخدمة المطلوبة *" autocomplete="off" readonly>
+                            <input type="hidden" id="serviceNeeded" name="serviceNeeded">
+                            <div class="country-dropdown" id="serviceDropdown"></div>
+                        </div>
+                    </div>
+                    <div class="form-group half">
+                        <input type="text" id="company" placeholder="اسم الشركة (اختياري)">
+                    </div>
+                </div>
+
+                <div class="form-group full">
+                    <textarea id="details" rows="2" placeholder="تفاصيل إضافية عن مشروعك..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn"> أرسل الطلب الآن</button>
+                <p class="form-note"> نرد عادةً خلال دقائق على واتساب أو البريد.</p>
+            </form>
+            <div class="success-message" id="successMessage" style="display:none;">
+                <h3> تم إرسال طلبك بنجاح!</h3>
+                <p>سنتواصل معك قريباً جداً.</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- ========== زر التواصل العائم ========== -->
+<div class="floating-contact" id="floatingContact">
+    <button class="contact-toggle" id="contactToggle" aria-label="فتح خيارات التواصل">
+        <svg class="contact-icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+        </svg>
+    </button>
+    <div class="contact-options" id="contactOptions">
+        <a href="https://wa.me/213776020680" target="_blank" rel="noopener noreferrer" class="contact-option whatsapp-option" title="واتساب">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884"/>
+            </svg>
+        </a>
+        <a href="https://t.me/vagusmind" target="_blank" rel="noopener noreferrer" class="contact-option telegram-option" title="تليجرام">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.16.16-.295.295-.605.295l.213-3.05 5.56-5.023c.242-.213-.054-.334-.373-.121l-6.87 4.326-2.96-.924c-.643-.204-.657-.643.136-.953l11.566-4.458c.538-.196 1.006.128.832.936z"/>
+            </svg>
+        </a>
+    </div>
+</div>
+
+    <script src="countries.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
